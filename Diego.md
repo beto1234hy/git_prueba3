@@ -1,1 +1,1 @@
-que onda que rollo este soy yo 
+soy carnal de l vilchis 
